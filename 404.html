@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | NOCT WEBSITES</title>
+  <meta name="description" content="The requested page could not be found. Return to NOCT WEBSITES homepage.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="main-content">
+    <section class="section" style="padding-top: 10rem; padding-bottom: 8rem; text-align: center;">
+      <div class="container container-narrow">
+        <span style="font-family: var(--font-mono); font-size: 1.1rem; font-weight: 800; color: var(--color-primary-light); background: rgba(37, 99, 235, 0.12); padding: 0.35rem 0.85rem; border-radius: var(--radius-full); border: 1px solid rgba(37, 99, 235, 0.3);">
+          ERROR 404
+        </span>
+
+        <h1 style="font-size: clamp(2.5rem, 6vw, 4.5rem); margin: 1.5rem 0 1rem 0;">
+          Page Not Found
+        </h1>
+
+        <p style="font-size: 1.2rem; color: var(--color-text-muted); max-width: 520px; margin: 0 auto 2.5rem auto;">
+          The page you are looking for doesn't exist or may have been moved. Let's get you back on track.
+        </p>
+
+        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+          <a href="index.html" class="btn btn-primary btn-lg">
+            Return to Homepage
+          </a>
+          <a href="start-project.html" class="btn btn-secondary btn-lg">
+            Start a Project
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initPage } from './js/main.js';
+    initPage('');
+  </script>
+</body>
+</html>

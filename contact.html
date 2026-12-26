@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | NOCT WEBSITES</title>
+  <meta name="description" content="Get in touch with NOCT WEBSITES to discuss your website design and development requirements.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="main-content">
+    <section class="section" style="padding-top: 7rem; padding-bottom: 2rem;">
+      <div class="container container-narrow">
+        <div class="text-center mb-4">
+          <div class="section-tag">Direct Communication</div>
+          <h1 style="margin-bottom: 0.75rem;">Contact NOCT WEBSITES</h1>
+          <p style="color: var(--color-text-muted); font-size: 1.15rem; max-width: 600px; margin: 0 auto;">
+            We are here to answer questions, discuss project scopes, and help you get started on your website.
+          </p>
+        </div>
+
+        <div class="grid-2" style="margin-top: 3rem;">
+          <!-- Left: Direct Inquiries Notice & Configurable Channels -->
+          <div class="card" style="padding: 2.5rem; background-color: #0A0F1D;">
+            <h3 style="font-size: 1.35rem; margin-bottom: 1rem;">Direct Channels</h3>
+            
+            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
+              The most comprehensive and efficient way to reach us is by submitting your project specifications through our structured intake form.
+            </p>
+
+            <div id="contact-methods-container" style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem;">
+              <!-- Rendered based on js/config.js -->
+            </div>
+
+            <div style="border-top: 1px solid var(--color-border); padding-top: 1.5rem;">
+              <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-text-dim); margin-bottom: 0.75rem;">
+                Configuring Contact Details
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-muted);">
+                The website owner can update email, WhatsApp, and phone numbers in <code style="font-family: var(--font-mono); color: var(--color-primary-light);">js/config.js</code>. Unconfigured methods remain hidden to prevent displaying placeholder information.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Project Intake CTA Card -->
+          <div class="card" style="padding: 2.5rem; background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), #0F172A); border-color: rgba(37, 99, 235, 0.4); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="width: 48px; height: 48px; border-radius: var(--radius-sm); background: var(--color-primary); color: #FFF; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+
+              <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem;">Start Your Website Brief</h3>
+              <p style="color: var(--color-text-light); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem;">
+                Have a clear website in mind? Fill out our 16-point questionnaire with your business name, page requirements, color preferences, and features.
+              </p>
+
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem; font-size: 0.95rem; color: var(--color-text-muted);">
+                <li style="display: flex; align-items: center; gap: 0.5rem;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  16-point tailored questionnaire
+                </li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Automatic draft saving
+                </li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Immediate reference ID &amp; JSON receipt
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <a href="start-project.html" class="btn btn-primary btn-block btn-lg">
+                Launch Project Form &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { siteConfig } from './js/config.js';
+
+    initPage('Contact');
+
+    const container = document.getElementById('contact-methods-container');
+    if (container) {
+      const { email, phone, whatsapp, address, socialLinks } = siteConfig.contact;
+      let hasConfiguredChannel = false;
+      let html = '';
+
+      if (email) {
+        hasConfiguredChannel = true;
+        html += `
+          <a href="mailto:${email}" class="btn btn-secondary btn-block" style="justify-content: flex-start; gap: 1rem; padding: 1rem 1.25rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Email: <strong>${email}</strong></span>
+          </a>
+        `;
+      }
+
+      if (whatsapp) {
+        hasConfiguredChannel = true;
+        html += `
+          <a href="https://wa.me/${whatsapp.replace(/[^0-9]/g, '')}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block" style="justify-content: flex-start; gap: 1rem; padding: 1rem 1.25rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>WhatsApp Direct: <strong>${whatsapp}</strong></span>
+          </a>
+        `;
+      }
+
+      if (phone) {
+        hasConfiguredChannel = true;
+        html += `
+          <a href="tel:${phone}" class="btn btn-secondary btn-block" style="justify-content: flex-start; gap: 1rem; padding: 1rem 1.25rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Telephone: <strong>${phone}</strong></span>
+          </a>
+        `;
+      }
+
+      if (!hasConfiguredChannel) {
+        html = `
+          <div style="background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); border-radius: var(--radius-sm); padding: 1.25rem;">
+            <p style="font-size: 0.95rem; color: var(--color-text-light); margin-bottom: 0.75rem;">
+              Direct email and phone channels are currently being routed through our intake workflow.
+            </p>
+            <p style="font-size: 0.875rem; color: var(--color-text-muted); margin: 0;">
+              Please submit your requirements using the <strong>Start a Project</strong> button. We review all submitted inquiries promptly and will respond directly to the phone or WhatsApp number you provide.
+            </p>
+          </div>
+        `;
+      }
+
+      container.innerHTML = html;
+    }
+  </script>
+</body>
+</html>

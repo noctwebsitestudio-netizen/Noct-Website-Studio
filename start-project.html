@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start a Project | NOCT WEBSITES</title>
+  <meta name="description" content="Submit your website specifications to NOCT WEBSITES. Complete our 16-point project intake form to receive a tailored project scope.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="main-content">
+    <section class="section" style="padding-top: 7rem; padding-bottom: 2rem;">
+      <div class="container container-narrow">
+        <div class="text-center mb-4">
+          <div class="section-tag">Project Intake</div>
+          <h1 style="margin-bottom: 0.75rem;">Start Your Website Project</h1>
+          <p style="color: var(--color-text-muted); font-size: 1.15rem; max-width: 600px; margin: 0 auto;">
+            Please complete the details below so we can understand your business and build your website to your exact needs.
+          </p>
+        </div>
+
+        <!-- Guidance Banner (Preserves original document intent with professional phrasing) -->
+        <div class="form-guidance-banner">
+          <div class="form-guidance-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+          </div>
+          <div class="form-guidance-content">
+            <h4>Helpful Guidance Before You Begin:</h4>
+            <p>&bull; <strong>Optional fields:</strong> Optional fields can be left blank. Blank optional answers will be treated as No or Not Provided, as applicable.</p>
+            <p>&bull; <strong>Design options:</strong> If you would like us to decide a design option, select <strong>"You decide"</strong> where available.</p>
+            <p>&bull; <strong>Auto-save:</strong> Your answers are automatically saved locally as you type, so you won't lose your work if you refresh.</p>
+          </div>
+        </div>
+
+        <!-- FORM WIZARD CARD -->
+        <div class="form-wizard-card">
+          <!-- Stepper Navigation Header -->
+          <div class="stepper-header">
+            <div class="stepper-progress-bar-bg" aria-hidden="true">
+              <div class="stepper-progress-bar-fill" id="stepper-progress-fill" style="width: 0%;"></div>
+            </div>
+
+            <nav aria-label="Form Progress">
+              <ol class="stepper-steps">
+                <li>
+                  <button type="button" class="step-indicator active" id="step-indicator-1">
+                    <span class="step-badge">1</span>
+                    <span class="step-label">Business Info</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="step-indicator" id="step-indicator-2">
+                    <span class="step-badge">2</span>
+                    <span class="step-label">Branding</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="step-indicator" id="step-indicator-3">
+                    <span class="step-badge">3</span>
+                    <span class="step-label">Contact</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="step-indicator" id="step-indicator-4">
+                    <span class="step-badge">4</span>
+                    <span class="step-label">Features</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="step-indicator" id="step-indicator-5">
+                    <span class="step-badge">5</span>
+                    <span class="step-label">Review</span>
+                  </button>
+                </li>
+              </ol>
+            </nav>
+          </div>
+
+          <!-- Form Element -->
+          <form id="project-request-form" novalidate>
+            <div class="form-body">
+              
+              <!-- STEP 1: SECTION A — BUSINESS INFORMATION -->
+              <div class="form-step active" id="form-step-1">
+                <div class="step-section-heading">
+                  <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary-light); font-weight: 700;">
+                    SECTION A &bull; STEP 1 OF 4
+                  </span>
+                  <h3>Business Information</h3>
+                  <p style="font-size: 0.9rem; color: var(--color-text-muted);">
+                    Tell us about your company and what you want the website to accomplish.
+                  </p>
+                </div>
+
+                <!-- Question 1: Business Name -->
+                <div class="form-group" id="group-business-name">
+                  <label for="field-business-name" class="form-label">
+                    <span><span class="question-number">1.</span> Business Name <span class="required-star">*</span></span>
+                  </label>
+                  <input type="text" id="field-business-name" class="form-control" placeholder="e.g. Apex Consulting, Solstice Bakery..." required>
+                  <p class="form-hint">The primary brand or trade name you operate under.</p>
+                  <div class="form-error-msg">Please provide your business name.</div>
+                </div>
+
+                <!-- Question 2: Business Type -->
+                <div class="form-group" id="group-business-type">
+                  <label for="field-business-type" class="form-label">
+                    <span><span class="question-number">2.</span> Business Type <span class="required-star">*</span></span>
+                  </label>
+                  <select id="field-business-type" class="form-select" required>
+                    <option value="" disabled selected>Select your industry / category...</option>
+                    <option value="Retail">Retail</option>
+                    <option value="Restaurant or Cafe">Restaurant or Cafe</option>
+                    <option value="Education">Education</option>
+                    <option value="Healthcare">Healthcare</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Personal Brand">Personal Brand</option>
+                    <option value="Professional Services">Professional Services</option>
+                    <option value="E-commerce">E-commerce</option>
+                    <option value="Other">Other (Please specify)</option>
+                  </select>
+                  <div class="form-error-msg">Please select a business category.</div>
+                </div>
+
+                <!-- Custom Input for Other Business Type -->
+                <div class="form-group" id="business-type-other-group" style="display: none;">
+                  <label for="field-business-type-other" class="form-label">
+                    <span>Specify Business Category</span>
+                  </label>
+                  <input type="text" id="field-business-type-other" class="form-control" placeholder="Describe your business category...">
+                </div>
+
+                <!-- Question 6: Services or Products -->
+                <div class="form-group" id="group-services-products">
+                  <label for="field-services-products" class="form-label">
+                    <span><span class="question-number">6.</span> Services or Products</span>
+                    <span class="optional-tag">Optional</span>
+                  </label>
+                  <textarea id="field-services-products" class="form-textarea" placeholder="List the primary products, services, or offerings your website will showcase..."></textarea>
+                  <p class="form-hint">Help us understand what your customers will be hiring you for or purchasing.</p>
+                </div>
+
+                <!-- Question 5: Number of Pages -->
+                <div class="form-group" id="group-number-of-pages">
+                  <label class="form-label">
+                    <span><span class="question-number">5.</span> Number of Pages</span>
+                    <span class="optional-tag">Select one</span>
+                  </label>
+                  <div class="radio-pill-group">
+                    <div>
+                      <input type="radio" name="numberOfPages" id="pages-1-3" value="1–3" class="radio-pill-input" checked>
+                      <label for="pages-1-3" class="radio-pill-label">1–3 Pages</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="numberOfPages" id="pages-4-5" value="4–5" class="radio-pill-input">
+                      <label for="pages-4-5" class="radio-pill-label">4–5 Pages</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="numberOfPages" id="pages-6-10" value="6–10" class="radio-pill-input">
+                      <label for="pages-6-10" class="radio-pill-label">6–10 Pages</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="numberOfPages" id="pages-10plus" value="More than 10" class="radio-pill-input">
+                      <label for="pages-10plus" class="radio-pill-label">10+ Pages</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="numberOfPages" id="pages-you-decide" value="You decide" class="radio-pill-input">
+                      <label for="pages-you-decide" class="radio-pill-label">You decide</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 2: SECTION B — BRANDING -->
+              <div class="form-step" id="form-step-2">
+                <div class="step-section-heading">
+                  <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary-light); font-weight: 700;">
+                    SECTION B &bull; STEP 2 OF 4
+                  </span>
+                  <h3>Branding &amp; Colors</h3>
+                  <p style="font-size: 0.9rem; color: var(--color-text-muted);">
+                    Define your brand identity, colors, and logo assets.
+                  </p>
+                </div>
+
+                <!-- Question 3: Existing Logo -->
+                <div class="form-group" id="group-has-logo">
+                  <label class="form-label">
+                    <span><span class="question-number">3.</span> Logo — Do you already have one?</span>
+                  </label>
+                  <div class="radio-pill-group">
+                    <div>
+                      <input type="radio" name="hasLogo" id="logo-yes" value="Yes" class="radio-pill-input">
+                      <label for="logo-yes" class="radio-pill-label">Yes</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="hasLogo" id="logo-no" value="No" class="radio-pill-input">
+                      <label for="logo-no" class="radio-pill-label">No</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="hasLogo" id="logo-need-help" value="Need Help" class="radio-pill-input" checked>
+                      <label for="logo-need-help" class="radio-pill-label">Need Help</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="hasLogo" id="logo-you-decide" value="You decide" class="radio-pill-input">
+                      <label for="logo-you-decide" class="radio-pill-label">You decide</label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Logo Upload Dropzone (Visible if Yes) -->
+                <div class="form-group" id="logo-upload-group" style="display: none;">
+                  <label class="form-label">
+                    <span>Upload Your Logo Asset</span>
+                    <span class="optional-tag">PNG, JPG, SVG, WebP (Max 5MB)</span>
+                  </label>
+                  <div class="file-dropzone" id="logo-dropzone">
+                    <input type="file" id="field-logo-file" accept="image/png, image/jpeg, image/svg+xml, image/webp" aria-label="Upload logo file">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="margin: 0 auto 0.5rem auto;">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <p style="font-size: 0.95rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.25rem;">
+                      Click or Drag &amp; Drop Logo File Here
+                    </p>
+                    <p style="font-size: 0.8rem; color: var(--color-text-dim);">
+                      Supports high-res PNG, vector SVG, JPG, or WebP.
+                    </p>
+                  </div>
+
+                  <div class="file-preview-box" id="logo-preview-box">
+                    <img src="" id="logo-preview-thumb" class="file-preview-thumb" alt="Uploaded logo preview">
+                    <div class="file-preview-info">
+                      <div class="file-preview-name" id="logo-preview-name">filename.png</div>
+                      <div class="file-preview-size" id="logo-preview-size">0 KB</div>
+                    </div>
+                    <button type="button" class="btn-icon-danger" id="logo-remove-btn" title="Remove logo" aria-label="Remove uploaded logo">&times;</button>
+                  </div>
+                </div>
+
+                <!-- Question 4: Brand Colors -->
+                <div class="form-group" id="group-brand-colors">
+                  <label for="field-brand-colors" class="form-label">
+                    <span><span class="question-number">4.</span> Brand Colors</span>
+                    <span class="optional-tag">HEX Codes or Description</span>
+                  </label>
+                  <div class="color-picker-row">
+                    <input type="color" id="picker-brand-colors" value="#2563EB" class="color-input-swatch" title="Choose color" aria-label="Color Picker for Brand Color">
+                    <input type="text" id="field-brand-colors" class="form-control" placeholder="e.g. #2563EB or 'Electric Blue and Dark Slate'" value="#2563EB">
+                  </div>
+                  <p class="form-hint">Enter your official branding HEX colors or descriptive names.</p>
+                </div>
+
+                <!-- Question 16: Main Colors -->
+                <div class="form-group" id="group-main-colors">
+                  <label for="field-main-colors" class="form-label">
+                    <span><span class="question-number">16.</span> Main Colors</span>
+                    <span class="optional-tag">Website Palette</span>
+                  </label>
+                  <div class="color-picker-row">
+                    <input type="color" id="picker-main-colors" value="#080B12" class="color-input-swatch" title="Choose color" aria-label="Color Picker for Main Website Background">
+                    <input type="text" id="field-main-colors" class="form-control" placeholder="e.g. Dark theme with blue accents, or #080B12, #2563EB" value="#080B12, #2563EB">
+                  </div>
+                  <p class="form-hint">Preferred background and contrast colors for the website.</p>
+                </div>
+              </div>
+
+              <!-- STEP 3: SECTION C — CONTACT & ONLINE PRESENCE -->
+              <div class="form-step" id="form-step-3">
+                <div class="step-section-heading">
+                  <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary-light); font-weight: 700;">
+                    SECTION C &bull; STEP 3 OF 4
+                  </span>
+                  <h3>Contact &amp; Online Presence</h3>
+                  <p style="font-size: 0.9rem; color: var(--color-text-muted);">
+                    Provide how customers and NOCT WEBSITES can get in touch with you.
+                  </p>
+                </div>
+
+                <!-- Question 7: Contact Number -->
+                <div class="form-group" id="group-contact-number">
+                  <label for="field-contact-number" class="form-label">
+                    <span><span class="question-number">7.</span> Contact Number <span class="required-star">*</span></span>
+                  </label>
+                  <input type="tel" id="field-contact-number" class="form-control" placeholder="+1 (555) 000-0000">
+                  <p class="form-hint">Primary phone number for business communications.</p>
+                  <div class="form-error-msg">Please provide at least a contact or WhatsApp number.</div>
+                </div>
+
+                <!-- Question 8: WhatsApp Number -->
+                <div class="form-group" id="group-whatsapp-number">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                    <label for="field-whatsapp-number" class="form-label" style="margin-bottom: 0;">
+                      <span><span class="question-number">8.</span> WhatsApp Number</span>
+                    </label>
+                    <button type="button" class="btn btn-sm btn-ghost" id="btn-same-as-contact" style="font-size: 0.75rem; padding: 0.2rem 0.5rem;">
+                      Same as Contact Number
+                    </button>
+                  </div>
+                  <input type="tel" id="field-whatsapp-number" class="form-control" placeholder="+1 (555) 000-0000">
+                  <p class="form-hint">Used for direct mobile updates or customer WhatsApp chat buttons.</p>
+                </div>
+
+                <!-- Question 9: Address -->
+                <div class="form-group" id="group-address">
+                  <label for="field-address" class="form-label">
+                    <span><span class="question-number">9.</span> Address</span>
+                    <span class="optional-tag">Optional</span>
+                  </label>
+                  <textarea id="field-address" class="form-textarea" style="min-height: 80px;" placeholder="Street address, Suite, City, State/Province, Country..."></textarea>
+                  <p class="form-hint">Leave blank if you operate purely online or from a private location.</p>
+                </div>
+
+                <!-- Question 10: Google Maps Location -->
+                <div class="form-group" id="group-maps-location">
+                  <label for="field-maps-location" class="form-label">
+                    <span><span class="question-number">10.</span> Google Maps Location</span>
+                    <span class="optional-tag">URL / Link</span>
+                  </label>
+                  <input type="url" id="field-maps-location" class="form-control" placeholder="https://maps.google.com/?q=...">
+                  <p class="form-hint">Share a Google Maps link to embed an interactive location map.</p>
+                  <div class="form-error-msg">Please provide a valid URL (http:// or https://) or leave blank.</div>
+                </div>
+
+                <!-- Question 11: Social Media Links -->
+                <div class="form-group" id="group-social-media">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                    <label class="form-label" style="margin-bottom: 0;">
+                      <span><span class="question-number">11.</span> Social Media Links</span>
+                    </label>
+                    <button type="button" class="btn btn-sm btn-secondary" id="add-social-btn" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;">
+                      + Add Platform Link
+                    </button>
+                  </div>
+                  <div class="social-repeater-list" id="social-repeater-container">
+                    <!-- Populated dynamically -->
+                  </div>
+                  <p class="form-hint">Add profiles you want linked on your website (Instagram, LinkedIn, X, Facebook, etc.).</p>
+                </div>
+              </div>
+
+              <!-- STEP 4: SECTION D — WEBSITE FEATURES -->
+              <div class="form-step" id="form-step-4">
+                <div class="step-section-heading">
+                  <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary-light); font-weight: 700;">
+                    SECTION D &bull; STEP 4 OF 4
+                  </span>
+                  <h3>Interactive Features &amp; Effects</h3>
+                  <p style="font-size: 0.9rem; color: var(--color-text-muted);">
+                    Specify dynamic behaviors and interactive visual elements.
+                  </p>
+                </div>
+
+                <!-- Question 12: Online Booking -->
+                <div class="form-group" id="group-online-booking">
+                  <label class="form-label">
+                    <span><span class="question-number">12.</span> Do you need online booking?</span>
+                  </label>
+                  <div class="radio-pill-group">
+                    <div>
+                      <input type="radio" name="needOnlineBooking" id="booking-yes" value="Yes" class="radio-pill-input">
+                      <label for="booking-yes" class="radio-pill-label">Yes</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="needOnlineBooking" id="booking-no" value="No" class="radio-pill-input" checked>
+                      <label for="booking-no" class="radio-pill-label">No</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="needOnlineBooking" id="booking-you-decide" value="You decide" class="radio-pill-input">
+                      <label for="booking-you-decide" class="radio-pill-label">You decide</label>
+                    </div>
+                  </div>
+                  <p class="form-hint">For appointment scheduling, calendar bookings, or reservation requests.</p>
+                </div>
+
+                <!-- Question 13: Animations -->
+                <div class="form-group" id="group-animations">
+                  <label class="form-label">
+                    <span><span class="question-number">13.</span> Do you want animations?</span>
+                  </label>
+                  <div class="radio-pill-group">
+                    <div>
+                      <input type="radio" name="wantAnimations" id="anim-yes" value="Yes" class="radio-pill-input" checked>
+                      <label for="anim-yes" class="radio-pill-label">Yes</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="wantAnimations" id="anim-no" value="No" class="radio-pill-input">
+                      <label for="anim-no" class="radio-pill-label">No</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="wantAnimations" id="anim-you-decide" value="You decide" class="radio-pill-input">
+                      <label for="anim-you-decide" class="radio-pill-label">You decide</label>
+                    </div>
+                  </div>
+                  <p class="form-hint">Smooth fade-ins, gentle scroll reveals, and interactive card highlights.</p>
+                </div>
+
+                <!-- Question 14: Moving Background -->
+                <div class="form-group" id="group-moving-background">
+                  <label class="form-label">
+                    <span><span class="question-number">14.</span> Do you want a moving background?</span>
+                  </label>
+                  <div class="radio-pill-group">
+                    <div>
+                      <input type="radio" name="wantMovingBackground" id="bg-yes" value="Yes" class="radio-pill-input">
+                      <label for="bg-yes" class="radio-pill-label">Yes</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="wantMovingBackground" id="bg-no" value="No" class="radio-pill-input" checked>
+                      <label for="bg-no" class="radio-pill-label">No</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="wantMovingBackground" id="bg-you-decide" value="You decide" class="radio-pill-input">
+                      <label for="bg-you-decide" class="radio-pill-label">You decide</label>
+                    </div>
+                  </div>
+                  <p class="form-hint">Subtle floating ambient gradients or particles.</p>
+                </div>
+
+                <!-- Question 15: Mouse Effects -->
+                <div class="form-group" id="group-mouse-effects">
+                  <label class="form-label">
+                    <span><span class="question-number">15.</span> Do you want mouse effects?</span>
+                  </label>
+                  <div class="radio-pill-group">
+                    <div>
+                      <input type="radio" name="wantMouseEffects" id="mouse-yes" value="Yes" class="radio-pill-input">
+                      <label for="mouse-yes" class="radio-pill-label">Yes</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="wantMouseEffects" id="mouse-no" value="No" class="radio-pill-input">
+                      <label for="mouse-no" class="radio-pill-label">No</label>
+                    </div>
+                    <div>
+                      <input type="radio" name="wantMouseEffects" id="mouse-you-decide" value="You decide" class="radio-pill-input" checked>
+                      <label for="mouse-you-decide" class="radio-pill-label">You decide</label>
+                    </div>
+                  </div>
+                  <p class="form-hint">Subtle cursor glow, card tilt, or interactive hover micro-interactions.</p>
+                </div>
+              </div>
+
+              <!-- STEP 5: SECTION E — REVIEW & LEGAL ACCEPTANCE -->
+              <div class="form-step" id="form-step-5">
+                <div class="step-section-heading">
+                  <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-primary-light); font-weight: 700;">
+                    CONFIRMATION &bull; FINAL STEP
+                  </span>
+                  <h3>Review Your Project Brief</h3>
+                  <p style="font-size: 0.9rem; color: var(--color-text-muted);">
+                    Review your 16 answers below. Click "Edit Section" on any card if you'd like to adjust an answer.
+                  </p>
+                </div>
+
+                <!-- Review Mount Point (Rendered dynamically) -->
+                <div id="review-summary-mount"></div>
+
+                <!-- MANDATORY TERMS & POLICIES CHECKBOX -->
+                <div class="terms-agreement-box">
+                  <label class="checkbox-custom-label">
+                    <input type="checkbox" id="terms-agreement-checkbox" class="checkbox-custom-input" required>
+                    <span>
+                      I have read and agree to the 
+                      <a href="terms.html" target="_blank" style="text-decoration: underline; font-weight: 700;">Terms &amp; Policies</a>. 
+                      I understand that all submitted details will be reviewed before work commences, and advance payment is required prior to project start.
+                    </span>
+                  </label>
+
+                  <div id="terms-agreement-error" style="display: none; color: var(--color-error); font-size: 0.85rem; margin-top: 0.75rem; font-weight: 600;">
+                    &bull; You must check this box to agree to the Terms &amp; Policies before submitting your project request.
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- Form Wizard Navigation Footer -->
+            <div class="form-footer-actions">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <button type="button" class="btn btn-secondary" id="step-prev-btn" style="visibility: hidden;">
+                  &larr; Back
+                </button>
+                <button type="button" class="btn btn-ghost" id="clear-draft-btn" style="font-size: 0.8rem; color: var(--color-text-dim);">
+                  Clear Form
+                </button>
+              </div>
+
+              <div class="draft-status-text" aria-live="polite">
+                <span class="draft-status-dot"></span> Draft saved locally
+              </div>
+
+              <div>
+                <button type="button" class="btn btn-primary" id="step-next-btn">
+                  Continue &rarr;
+                </button>
+                <button type="submit" class="btn btn-primary" id="step-submit-btn" style="display: none;">
+                  Submit Project Request
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { initProjectForm } from './js/form.js';
+
+    initPage('Start a Project');
+    initProjectForm();
+  </script>
+</body>
+</html>

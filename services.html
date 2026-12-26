@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | NOCT WEBSITES</title>
+  <meta name="description" content="Explore our dedicated web design and development services: Business Websites, Portfolios, Landing Pages, Redesigns, and Custom Solutions.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="main-content">
+    <!-- Header Section -->
+    <section class="section" style="padding-top: 7rem; padding-bottom: 3.5rem; text-align: center;">
+      <div class="container container-narrow">
+        <div class="section-tag">Capabilities</div>
+        <h1 style="margin-bottom: 1.25rem;">Website Development Services</h1>
+        <p style="font-size: 1.2rem; color: var(--color-text-muted); max-width: 640px; margin: 0 auto 2rem auto;">
+          From focused single-page landing experiences to comprehensive business portals, we create websites designed specifically for your venture.
+        </p>
+        <a href="start-project.html" class="btn btn-primary btn-lg">
+          Request a Project Estimate
+        </a>
+      </div>
+    </section>
+
+    <!-- Detailed Services List -->
+    <section class="section" style="padding-top: 1rem;">
+      <div class="container" id="services-detailed-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+    </section>
+
+    <!-- Service FAQ / Honest Process Guidance -->
+    <section class="section" style="background-color: #0A0E1A; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <div class="section-tag">Transparency</div>
+          <h2 class="section-title">How Projects Are Estimated</h2>
+          <p class="section-subtitle">
+            Because every project has different scope, we do not advertise rigid fixed prices. Here is how we evaluate your requirements.
+          </p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="card">
+            <h3 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: #FFFFFF;">
+              1. Scope &amp; Page Requirements
+            </h3>
+            <p style="font-size: 0.95rem;">
+              The number of unique templates, page layouts, and specific functional requirements (such as booking workflows, custom inquiry forms, or animations) determines the project scale.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: #FFFFFF;">
+              2. Content Readiness
+            </h3>
+            <p style="font-size: 0.95rem;">
+              Projects proceed most smoothly when you provide business text, branding guidelines, and images. If you need help with branding or logo design, select "Need Help" on the intake form.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: #FFFFFF;">
+              3. Honest Feedback &amp; Revisions
+            </h3>
+            <p style="font-size: 0.95rem;">
+              Per our transparent Terms &amp; Policies, projects include up to 3 rounds of minor revisions at no additional cost to ensure the finished website matches your expectations.
+            </p>
+          </div>
+        </div>
+
+        <div class="text-center" style="margin-top: 3rem;">
+          <a href="start-project.html" class="btn btn-primary btn-lg">
+            Start Your Project Form
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { siteConfig } from './js/config.js';
+
+    initPage('Services');
+
+    const container = document.getElementById('services-detailed-container');
+    if (container) {
+      container.innerHTML = siteConfig.services.map((service, index) => `
+        <article class="card mb-4" id="${service.id}" style="padding: 2.5rem; background-color: #0C1222;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div>
+              <span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-primary-light); font-weight: 700;">
+                SERVICE 0${index + 1}
+              </span>
+              <h2 style="font-size: 1.85rem; margin-top: 0.25rem;">${service.name}</h2>
+            </div>
+            <a href="start-project.html?service=${service.id}" class="btn btn-primary">
+              Request Estimate &rarr;
+            </a>
+          </div>
+
+          <p style="font-size: 1.1rem; color: var(--color-text-light); max-width: 800px; margin-bottom: 1.5rem;">
+            ${service.fullDescription}
+          </p>
+
+          <div class="grid-2" style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border);">
+            <div>
+              <h4 style="font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-primary-light); margin-bottom: 1rem;">
+                Typical Deliverables
+              </h4>
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem;">
+                ${service.deliverables.map(del => `
+                  <li style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.925rem; color: var(--color-text-muted);">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.5">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    ${del}
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+
+            <div>
+              <h4 style="font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-primary-light); margin-bottom: 1rem;">
+                Ideal For
+              </h4>
+              <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.7;">
+                ${service.idealFor}
+              </p>
+
+              <div style="margin-top: 1.5rem;">
+                <span class="badge badge-concept">Custom Quote Based on Scope</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+  </script>
+</body>
+</html>

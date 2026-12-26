@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work | NOCT WEBSITES</title>
+  <meta name="description" content="Explore demonstration concepts and project showcases by NOCT WEBSITES. Transparently presented concepts and digital craftsmanship.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="main-content">
+    <section class="section" style="padding-top: 7rem; padding-bottom: 2.5rem; text-align: center;">
+      <div class="container container-narrow">
+        <div class="section-tag">Showcase</div>
+        <h1 style="margin-bottom: 1.25rem;">Demonstration Concepts &amp; Work</h1>
+        <p style="font-size: 1.15rem; color: var(--color-text-muted); max-width: 640px; margin: 0 auto;">
+          We believe in complete honesty. The projects featured below are concept prototypes designed to demonstrate our layout craftsmanship, design standards, and responsive code.
+        </p>
+      </div>
+    </section>
+
+    <!-- Category Filter Controls -->
+    <section class="section" style="padding-top: 0; padding-bottom: 2rem;">
+      <div class="container">
+        <div style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap;" id="portfolio-filters">
+          <button class="btn btn-sm btn-secondary filter-tab-btn active" data-filter="all">All Projects</button>
+          <button class="btn btn-sm btn-secondary filter-tab-btn" data-filter="Business Website">Business</button>
+          <button class="btn btn-sm btn-secondary filter-tab-btn" data-filter="Portfolio Website">Portfolio</button>
+          <button class="btn btn-sm btn-secondary filter-tab-btn" data-filter="Landing Page">Landing Page</button>
+          <button class="btn btn-sm btn-secondary filter-tab-btn" data-filter="Custom Website">Custom Solutions</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Grid Container -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="grid-3" id="work-grid">
+          <!-- Populated by portfolio.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section" style="background-color: #0A0E1A; border-top: 1px solid var(--color-border);">
+      <div class="container container-narrow text-center">
+        <div class="section-tag">Next Step</div>
+        <h2 style="margin-bottom: 1rem;">Ready to Build Your Website?</h2>
+        <p style="color: var(--color-text-muted); margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+          Whether you need a sleek landing page or a full multi-page business website, tell us about your goals.
+        </p>
+        <a href="start-project.html" class="btn btn-primary btn-lg">
+          Start Your Project Brief
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script type="module">
+    import { initPage } from './js/main.js';
+    import { renderPortfolioGrid } from './js/portfolio.js';
+
+    initPage('Our Work');
+
+    // Initial render
+    renderPortfolioGrid('work-grid', { filter: 'all' });
+
+    // Filter tab handler
+    const filterButtons = document.querySelectorAll('.filter-tab-btn');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('active');
+          b.classList.remove('btn-primary');
+          b.classList.add('btn-secondary');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('btn-secondary');
+        btn.classList.add('btn-primary');
+
+        const filter = btn.getAttribute('data-filter') || 'all';
+        renderPortfolioGrid('work-grid', { filter });
+      });
+    });
+  </script>
+</body>
+</html>

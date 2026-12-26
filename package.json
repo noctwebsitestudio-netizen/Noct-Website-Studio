@@ -1,0 +1,21 @@
+{
+  "name": "noct-websites",
+  "version": "1.0.0",
+  "description": "Official website and customer project intake platform for NOCT WEBSITES web development agency.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test/run-tests.js"
+  },
+  "keywords": [
+    "web-development",
+    "agency",
+    "noct-websites",
+    "portfolio",
+    "project-inquiry"
+  ],
+  "author": "NOCT WEBSITES",
+  "license": "UNLICENSED"
+}
